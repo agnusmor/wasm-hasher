@@ -13,7 +13,7 @@ default = ["console_error_panic_hook"]
 [dependencies]
 wasm-bindgen = "0.2.84"
 wasm-bindgen-file-reader = "1.0.0"
-sha2 = "0.10.8"
+sha2 = "0.11.0"
 byteorder = "1.5.0"
 
 # The `console_error_panic_hook` crate provides better debugging of panics by
